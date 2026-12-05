@@ -5,6 +5,10 @@ A dynamic, remotely updated avatar pedestal grid system for VRChat worlds built 
 
 ![Preomo thumbnail showing a screenshot of the demo world](https://img.itch.zone/aW1nLzMzMzYzMTc5LnBuZw==/original/5QeMXU.png)
 
+[Itch.io Page to help support me with donations while buying the prefab](https://irongut1.itch.io/vrc-remote-simplicity)
+
+[**Demo world**](https://vrchat.com/home/world/wrld_ed0857e9-6c19-452c-9325-d896297b07e6)
+
 ---
 
 ## Key Features
